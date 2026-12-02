@@ -6,4 +6,4 @@ while n>0:
     Sum=Sum+temp
     Product=Product * temp
     n=n//10
-print(Product - Sum)
+print(Product - Sum) 
