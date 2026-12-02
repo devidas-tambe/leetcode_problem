@@ -7,3 +7,4 @@ while n>0:
     Product=Product * temp
     n=n//10
 print(Product - Sum) 
+ 
