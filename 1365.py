@@ -7,3 +7,4 @@ for i in nums:
       c+=1
   temp.append(c)
 print(temp) 
+ 
