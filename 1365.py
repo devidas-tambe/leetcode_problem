@@ -6,4 +6,4 @@ for i in nums:
     if i>j:
       c+=1
   temp.append(c)
-print(temp)
+print(temp) 
