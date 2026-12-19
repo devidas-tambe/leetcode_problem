@@ -5,7 +5,7 @@ d = {}
 for i in words[0]:
     d[i] = d.get(i, 0) + 1
 
-for word in words[1:]:
+for word in words[1:]: 
 
     temp = {}
 
