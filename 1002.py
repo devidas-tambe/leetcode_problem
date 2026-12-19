@@ -1,6 +1,6 @@
 words = ["abc", "bcd", "abcd"]
 
-d = {}
+d = {}  
 
 for i in words[0]:
     d[i] = d.get(i, 0) + 1
