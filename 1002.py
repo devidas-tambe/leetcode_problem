@@ -1,5 +1,5 @@
 words = ["abc", "bcd", "abcd"]
-
+ 
 d = {}      
 
 for i in words[0]:
